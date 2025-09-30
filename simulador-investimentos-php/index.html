@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Investimento</title>
+</head>
+<body>
+    <main>
+        <form action="investimento.php" method="post">
+            <h1>Preencha os seguintes campos</h1>
+            <label for="capital-inicial">Quanto você deseja investir?(R$) <input type="number" name="capital-inicial" id="id-capital-inicial" required></label><br><br>
+
+            <label for="juros-anual">Qual a taxa de juros anual(%) <input type="number" name="juros-anual" id="id-juros-anual" required></label><br><br>
+
+            <label for="tempo-investido">Pretende manter o investimento por quantos anos? <input type="number" name="tempo-investido" id="id-tempo-investido" placeholder="apenas números" required></label><br><br>
+
+            <input type="submit" value="Calcular">
+        </form>
+    </main>
+</body>
+</html>
